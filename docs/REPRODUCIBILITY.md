@@ -1,6 +1,6 @@
 # Reproducibility and result provenance
 
-This folder packages the architecture, local evaluation implementation, exact dataset split manifests, three tensor-only checkpoints, and historical experiment summaries. The original PyCharm project was left in place.
+This folder packages the architecture, local evaluation implementation, exact dataset split manifests, one tensor-only checkpoint for the final NEU-DET WDR-YOLOv8 model, and historical experiment summaries. The original PyCharm project was left in place.
 
 ## Verified observations
 
@@ -24,6 +24,6 @@ The local loss implementation is retained in the vendor snapshot. It must not be
 
 ## Verification performed
 
-The release passed 18 model-config forward/fuse smoke checks, Haar reconstruction and gradient checks, strict loading of the three exported state dictionaries, exact CPU probe agreement with the three trusted original checkpoints, an interrupted two-epoch synthetic training/resume run, one image prediction, a short GPU benchmark smoke run, and read-only data-manifest checks. See `results/release_verification/` for machine-readable evaluation metrics. These checks are evidence of code portability and checkpoint behavior; they are not independent repetitions of every historic training run.
+The release checks covered 18 model-config forward/fuse cases, Haar reconstruction and gradients, strict state-dictionary loading, CPU prediction agreement with trusted original checkpoints, a short training/resume run, image prediction, GPU benchmark smoke testing, and data-manifest checks. These checks were performed before reducing the distributed checkpoints to one file. Only the final NEU-DET WDR-YOLOv8 checkpoint is retained in this folder; the GC10-DET checkpoint files are not distributed. See `results/release_verification/` for machine-readable evaluation metrics. These checks are evidence of code portability and checkpoint behavior; they are not independent repetitions of every historic training run.
 
-Use the single `pyttorch` environment described in `README.md` for every included model configuration: Python 3.11.17, torch 2.9.1+cu128, torchvision 0.24.1+cu128 and bundled Ultralytics 8.4.26. `requirements.txt` pins the other direct package versions. The original trusted `.pt` files were loaded locally for the export; the released `.pth` files store only tensors and metadata. The machine-readable records in `results/` retain their original split identifiers and metric values.
+Use the single `pyttorch` environment described in `README.md` for every included model configuration: Python 3.11.17, torch 2.9.1+cu128, torchvision 0.24.1+cu128 and bundled Ultralytics 8.4.26. `requirements.txt` pins the other direct package versions. The trusted NEU-DET `.pt` file was loaded locally for the export; the retained `.pth` file stores only tensors and metadata. The machine-readable records in `results/` retain their original split identifiers and metric values; GC10-DET checkpoint files are not included.

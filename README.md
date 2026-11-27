@@ -44,7 +44,7 @@ Code for **WDR-YOLOv8: lightweight steel surface defect detection with multifreq
 
 | Path | Contents |
 | --- | --- |
-| `checkpoints/` | Exported tensor-only model weights and their manifest. |
+| `checkpoints/` | The final NEU-DET WDR-YOLOv8 tensor-only weight file and its manifest. |
 | `configs/models/` | Model architectures, including the final WDR-YOLOv8 and ablation variants. |
 | `configs/data/` | Dataset configuration files. |
 | `configs/training/` | Training settings. |
@@ -61,4 +61,3 @@ Code for **WDR-YOLOv8: lightweight steel surface defect detection with multifreq
 | `benchmark.py` | Measure model forward-pass throughput. |
 | `prepare_data.py`, `convert_gc10det.py` | Verify or prepare the recorded datasets. |
 | `requirements.txt` | Pinned Python dependencies. |
-
