@@ -17,3 +17,5 @@ runs/
 *.pt
 *.pth
 !checkpoints/wdr_yolov8_neudet.pth
+!checkpoints/wdr_yolov8_gc10det.pth
+!checkpoints/yolov8n_gc10det.pth
