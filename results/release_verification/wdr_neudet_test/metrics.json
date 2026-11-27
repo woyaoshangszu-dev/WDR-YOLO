@@ -1,0 +1,32 @@
+{
+  "split": "test",
+  "weights_file": "wdr_yolov8_neudet.pth",
+  "weights_sha256": "0cd2b8407b6ce39d88ab1ec55682144fc23b329973134af8d0f70b94cb9e504f",
+  "dataset_config_sha256": "0484a6c8ed714cbba19533466ebe6b5d5b6d414900f67ac02d9c533731dad95f",
+  "P_percent": 78.42960064957265,
+  "R_percent": 65.96965006296315,
+  "mAP50_percent": 75.43288612238831,
+  "mAP50_95_percent": 43.16467717087921,
+  "imgsz": 640,
+  "batch": 16,
+  "conf_min": 0.001,
+  "nms_iou": 0.7,
+  "half": false,
+  "speed_ms_per_image": {
+    "preprocess": 0.22002166596293035,
+    "inference": 2.051493333419785,
+    "loss": 0.0004522230786581834,
+    "postprocess": 0.618002777466447
+  },
+  "environment": {
+    "python": "3.11.17",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "ultralytics": "8.4.26"
+  },
+  "P_R_definition": "Operating point of maximum smoothed mean F1, from bundled Ultralytics metrics"
+}

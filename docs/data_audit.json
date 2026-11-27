@@ -1,0 +1,85 @@
+{
+  "neudet": {
+    "source_root_relative": "datasets/NEU-DET_Yolo-master/split_811",
+    "counts": {
+      "train": {
+        "images": 1440,
+        "labels": 1440
+      },
+      "val": {
+        "images": 180,
+        "labels": 180
+      },
+      "test": {
+        "images": 180,
+        "labels": 180
+      }
+    },
+    "cross_split_byte_duplicates": [],
+    "cross_split_filename_overlap": [],
+    "missing_labels": [],
+    "extra_labels": [],
+    "within_split_ambiguous_stems": [],
+    "manifests": {
+      "train": {
+        "csv": "splits/neudet/train.csv",
+        "sha256": "ed663c7471310f1f48137cb2d7e386506e44f9592e25a0323b6bac3fcb8438e0"
+      },
+      "val": {
+        "csv": "splits/neudet/val.csv",
+        "sha256": "1fa0e0a3dbd7158afde3a90815622f0d368ce91bef7f2a7ab2d1e875dd123cec"
+      },
+      "test": {
+        "csv": "splits/neudet/test.csv",
+        "sha256": "a5a4bdd4623531cef123db6255972036e33d19926a2f9464f6ef57a54bb078b7"
+      }
+    },
+    "scope": "SHA-256 byte equality only; does not establish the absence of near-duplicates or related crops."
+  },
+  "gc10det": {
+    "source_root_relative": "datasets/GC10-DET/yolo",
+    "counts": {
+      "train": {
+        "images": 1833,
+        "labels": 1833
+      },
+      "val": {
+        "images": 229,
+        "labels": 229
+      },
+      "test": {
+        "images": 229,
+        "labels": 230
+      }
+    },
+    "cross_split_byte_duplicates": [],
+    "cross_split_filename_overlap": [],
+    "missing_labels": [],
+    "extra_labels": [
+      "test/labels/img_01_425501900_00018.txt"
+    ],
+    "within_split_ambiguous_stems": [],
+    "manifests": {
+      "train": {
+        "csv": "splits/gc10det/train.csv",
+        "sha256": "807a526345f41753a4851e82ab91b4877b2796d187fc2cac54413d93f8612d54"
+      },
+      "val": {
+        "csv": "splits/gc10det/val.csv",
+        "sha256": "494975a0ec2406e1eceeccdc4eb2a94cac4ffa54051c9b6f769d408055de2155"
+      },
+      "test": {
+        "csv": "splits/gc10det/test.csv",
+        "sha256": "8fa5ca17eb6910f558d22dc7dabc03c7b506f0289a3bd254f91b4ed80cc61579"
+      }
+    },
+    "scope": "SHA-256 byte equality only; does not establish the absence of near-duplicates or related crops.",
+    "preprocessing_evidence": {
+      "source_script_relative": "datasets/GC10-DET/convert_split.py",
+      "source_sha256": "64476391686e821472450507bd05e49a9f888a24a3054696d1041f47557c4456",
+      "content_deduplication_evidenced": false,
+      "observed_behavior": "Image files in numeric class folders are indexed by filename (later duplicate filenames replace earlier entries); XML annotations are matched by filename; unknown class names are skipped; only nonempty valid annotation pairs are retained; pairs are shuffled and split 80/10/10. No image-content hash or similarity deduplication is implemented.",
+      "warning": "Do not call this content-deduplicated without additional provenance. Current inventory verifies counts and no cross-split byte-identical images."
+    }
+  }
+}

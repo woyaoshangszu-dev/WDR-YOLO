@@ -1,0 +1,32 @@
+[
+  {
+    "file": "checkpoints/wdr_yolov8_neudet.pth",
+    "sha256": "0cd2b8407b6ce39d88ab1ec55682144fc23b329973134af8d0f70b94cb9e504f",
+    "source_relative": "runs/dwr_neck_ablation/wtconv_dwr_neck_repdetectreg_seed0/weights/best.pt",
+    "source_sha256": "451ea3730b032ba5efc3d553079e226709a719c04a8e53d9d8c8998e696e56f1",
+    "strict_state_dict_load": true,
+    "prediction_bitwise_equal_on_cpu_probe": true,
+    "parameters_unfused": 2850132,
+    "purpose": "inference/evaluation; no optimizer state; not for exact resume"
+  },
+  {
+    "file": "checkpoints/wdr_yolov8_gc10det.pth",
+    "sha256": "785afb04df7e2ba3b8ca04659a923562de739c30ae6953910cc419066c4c6fa0",
+    "source_relative": "runs/gc10det_full_model/wtconv_dwr_rep_seed0/weights/best.pt",
+    "source_sha256": "7e923c6f2090407dc98f74f2b296570c47704c2a6247f0c987d408d6c3666ece",
+    "strict_state_dict_load": true,
+    "prediction_bitwise_equal_on_cpu_probe": true,
+    "parameters_unfused": 2850912,
+    "purpose": "inference/evaluation; no optimizer state; not for exact resume"
+  },
+  {
+    "file": "checkpoints/yolov8n_gc10det.pth",
+    "sha256": "0208b8da932c2d27227add7d8ed2e6d58cbdbd3115839f775e2de50420d01c34",
+    "source_relative": "runs/gc10det_baseline/yolov8n_seed0/weights/best.pt",
+    "source_sha256": "f6475014f3c003acd7c9b7a7a191e92f4672701ec638460d8e95857bc5d0df70",
+    "strict_state_dict_load": true,
+    "prediction_bitwise_equal_on_cpu_probe": true,
+    "parameters_unfused": 3012798,
+    "purpose": "inference/evaluation; no optimizer state; not for exact resume"
+  }
+]

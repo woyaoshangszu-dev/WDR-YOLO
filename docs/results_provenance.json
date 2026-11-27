@@ -1,0 +1,32 @@
+[
+  {
+    "release_file": "results/historical/neudet_module_ablation.csv",
+    "original_relative": "runs/dwr_neck_ablation/summary.csv",
+    "source_sha256": "1875b4e4964db56b16657fcf3981ddccb0db14064d5c7f3abea15fe3948d78eb",
+    "transformation": "Removed absolute checkpoint-path column where present; numerical values unchanged."
+  },
+  {
+    "release_file": "results/historical/neudet_attention_placement.csv",
+    "original_relative": "runs/attention_position_ablation/summary.csv",
+    "source_sha256": "cad2683cb9b13733e714c8c3391277c7d1a119df588b627fafcac195f1b2ba3e",
+    "transformation": "Removed absolute checkpoint-path column where present; numerical values unchanged."
+  },
+  {
+    "release_file": "results/historical/gc10det_baseline.csv",
+    "original_relative": "runs/gc10det_baseline/summary.csv",
+    "source_sha256": "2d051906a52fa1b9e4da1f6d81a2ac34c9753fddee6544dcbdee81cf93252a2d",
+    "transformation": "Removed absolute checkpoint-path column where present; numerical values unchanged."
+  },
+  {
+    "release_file": "results/historical/gc10det_wdr.csv",
+    "original_relative": "runs/gc10det_full_model/summary.csv",
+    "source_sha256": "9b16fc67b82294ce41c2b62d34dd917a58271f6ea0c9308753f7cf099de4209b",
+    "transformation": "Removed absolute checkpoint-path column where present; numerical values unchanged."
+  },
+  {
+    "release_file": "results/historical/neudet_wavelet_depth.csv",
+    "original_relative": "runs/wtconv_level_ablation_v2/test_results.csv",
+    "source_sha256": "385e45271ac4b68f4e4d0294fd5131ffec09f8ead7f2b75202917dec826cd28e",
+    "transformation": "Removed absolute checkpoint-path column where present; numerical values unchanged."
+  }
+]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when a confirmed bibliographic record is available. This release does not assert publication or a DOI."
+type: software
+title: "WDR-YOLOv8 research code"
+authors:
+  - family-names: Hou
+    given-names: Huaishu
+  - family-names: Hu
+    given-names: Jin
+version: 0.1.0
+license: AGPL-3.0
