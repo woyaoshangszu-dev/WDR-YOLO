@@ -61,4 +61,4 @@ Code for **WDR-YOLOv8: lightweight steel surface defect detection with multifreq
 | `benchmark.py` | Measure model forward-pass throughput. |
 | `prepare_data.py`, `convert_gc10det.py` | Verify or prepare the recorded datasets. |
 | `requirements.txt` | Pinned Python dependencies. |
-| `SHA256SUMS.txt` | SHA-256 checksums for released files. |
+
